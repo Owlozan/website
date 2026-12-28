@@ -1,0 +1,92 @@
+:root {
+  color-scheme: light;
+
+  /* Owlozan brand palette */
+  --brand-navy: #06183F;
+  --brand-midnight: #031238;
+  --brand-deep-blue: #102D70;
+  --brand-blue: #0758D6;
+  --brand-cyan: #08A7F5;
+  --brand-slate: #536A91;
+  --white: #FFFFFF;
+
+  /* Light surfaces */
+  --color-bg: #F7F9FC;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #EEF3FA;
+  --color-text: #06183F;
+  --color-text-muted: #536A91;
+  --color-border: #DCE4EF;
+
+  /* Dark surfaces */
+  --color-dark-bg: #031238;
+  --color-dark-surface: #06183F;
+  --color-dark-text: #FFFFFF;
+  --color-dark-muted: #C2CEE0;
+  --color-dark-border: #29416C;
+
+  /* Interactive colors */
+  --color-primary: #0758D6;
+  --color-accent: #08A7F5;
+  --color-accent-text: #031238;
+  --color-focus: #08A7F5;
+
+  /* Typography */
+  --font-sans:
+    "Segoe UI",
+    Tahoma,
+    Arial,
+    sans-serif;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.75rem;
+  --font-size-3xl: clamp(2rem, 5vw, 3.5rem);
+
+  /* Layout */
+  --container-width: 1200px;
+  --header-height: 76px;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+
+  /* Borders and shadows */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.75rem;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 2px 8px rgb(6 24 63 / 6%);
+  --shadow-md: 0 12px 32px rgb(6 24 63 / 10%);
+  --shadow-lg: 0 24px 64px rgb(6 24 63 / 16%);
+
+  /* Motion */
+  --transition-fast: 160ms ease;
+  --transition-normal: 240ms ease;
+}
+
+/* Dark theme tokens */
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-bg: #031238;
+  --color-surface: #06183F;
+  --color-surface-muted: #102D70;
+  --color-text: #FFFFFF;
+  --color-text-muted: #C2CEE0;
+  --color-border: #29416C;
+  --color-primary: #08A7F5;
+  --color-accent-text: #031238;
+}

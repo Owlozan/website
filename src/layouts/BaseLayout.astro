@@ -1,0 +1,51 @@
+---
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description: string;
+  lang?: "en" | "ar";
+  dir?: "ltr" | "rtl";
+  canonicalURL?: string;
+}
+
+const {
+  title,
+  description,
+  lang = "en",
+  dir = lang === "ar" ? "rtl" : "ltr",
+  canonicalURL,
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang={lang} dir={dir}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#06183F" />
+    <meta name="robots" content="index, follow" />
+
+    <title>{title}</title>
+
+    {canonicalURL && (
+      <link rel="canonical" href={canonicalURL} />
+    )}
+
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="/brand/owlozan-app-icon-final.svg"
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:locale" content={lang === "ar" ? "ar" : "en"} />
+  </head>
+
+  <body>
+    <slot />
+  </body>
+</html>

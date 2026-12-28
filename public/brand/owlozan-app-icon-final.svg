@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#08A7F5"/><stop offset=".52" stop-color="#0754D2"/><stop offset="1" stop-color="#06133D"/>
+ </linearGradient>
+ <clipPath id="clip"><rect width="1024" height="1024" rx="210"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="1024" height="1024" fill="url(#bg)"/>
+ <path d="M-50 780 Q390 470 1080 90 V1080 H-50Z" fill="#020D32" opacity=".18"/>
+ <!-- compact centered owl silhouette -->
+ <path fill="#fff" d="M512 245
+ C445 177 363 158 285 177 C207 196 153 244 132 310
+ C111 374 133 448 177 498 C214 540 260 562 313 572
+ C372 583 432 574 478 615 L512 655 L546 615
+ C592 574 652 583 711 572 C764 562 810 540 847 498
+ C891 448 913 374 892 310 C871 244 817 196 739 177
+ C661 158 579 177 512 245 Z"/>
+ <!-- owl ear tips integrated with head -->
+ <path fill="#fff" d="M132 310 Q122 218 174 145 Q213 208 300 224 Q202 239 132 310Z"/>
+ <path fill="#fff" d="M892 310 Q902 218 850 145 Q811 208 724 224 Q822 239 892 310Z"/>
+ <!-- matched O-shaped eyes; both circles safely inside the icon -->
+ <circle cx="355" cy="405" r="126" fill="#06183F"/>
+ <circle cx="669" cy="405" r="126" fill="#06183F"/>
+ <circle cx="355" cy="405" r="79" fill="#fff"/>
+ <circle cx="669" cy="405" r="79" fill="#fff"/>
+ <circle cx="355" cy="405" r="47" fill="#06183F"/>
+ <circle cx="669" cy="405" r="47" fill="#06183F"/>
+ <circle cx="371" cy="388" r="11" fill="#fff"/>
+ <circle cx="685" cy="388" r="11" fill="#fff"/>
+ <!-- small central beak -->
+ <path fill="#06183F" d="M472 530 Q512 553 552 530 L512 607Z"/>
+</g>
+</svg>
